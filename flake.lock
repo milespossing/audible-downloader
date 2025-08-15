@@ -1,0 +1,44 @@
+{
+  "nodes": {
+    "audible-cli-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1734276572,
+        "narHash": "sha256-ovSivCscWkbbWPslorMhfvrbPCs2LG+9aiSZXKGjDjs=",
+        "owner": "devvythelopper",
+        "repo": "audible-cli",
+        "rev": "49168cf232babc5f0cf88a93d61c7890110cf1dd",
+        "type": "github"
+      },
+      "original": {
+        "owner": "devvythelopper",
+        "repo": "audible-cli",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1751786137,
+        "narHash": "sha256-lIlUKVGCGsh0Q2EA7/6xRtKUZjaQ/ur8uUyY+MynHXQ=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "ceb24d94c6feaa4e8737a8e2bd3cf71c3a7eaaa0",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "audible-cli-src": "audible-cli-src",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
